@@ -2,8 +2,6 @@
     
 ![](https://i.imgur.com/VvoWlWo.gif)
 
-<div align="center">
-<img align="right" width="50%" src="https://github-readme-stats.vercel.app/api?username=bar-d&show_icons=true&theme=radical"/>
 
  
 ### Experience 
@@ -18,20 +16,18 @@
 </div>
  
 ---
-  
-<img align="right" width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bar-d&theme=dracula&layout=compact"/></a>
 
-### Skills&Tools
-<div align="center">
+<img align="left" width="36%" alt="bard's GitHub activity stats" src="https://github-stats-extended.vercel.app/api?username=bar-d&amp;theme_light=light_github&amp;theme_dark=dark_github&amp;hide_border=true&amp;hide_rank=true&amp;show_icons=true">
 
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=Swift&logoColor=white&edge_flat=false) 
-![iOS](https://img.shields.io/badge/iOS-222222?style=flat-square&logo=Apple&logoColor=white) 
-<img src="https://img.shields.io/badge/XCode-147EFB?style=flat-square&logo=xcode&logoColor=white"/>
-    
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white"/>
-
-  <br>
- 
+<h3 align="center">Skills &amp; Tools</h3>
+<p align="center">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&amp;logo=Swift&amp;logoColor=white&amp;edge_flat=false">
+  <img alt="iOS" src="https://img.shields.io/badge/iOS-222222?style=flat-square&amp;logo=Apple&amp;logoColor=white">
+  <img alt="Xcode" src="https://img.shields.io/badge/XCode-147EFB?style=flat-square&amp;logo=xcode&amp;logoColor=white">
+</p>
+<p align="center">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=Git&amp;logoColor=white">
+</p>
+<br clear="all">
 </div>
- 
